@@ -1,0 +1,16 @@
+{
+  "name": "secure-api-lab",
+  "version": "1.0.0",
+  "description": "Secure REST API on Node.js and Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-client.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
